@@ -1,8 +1,8 @@
 {
-  "name": "nuxt-claude-starter",
+  "name": "pushly-cloud",
   "version": "0.1.0",
   "private": true,
-  "description": "Opinionated Nuxt 4 + Supabase + AI starter with batteries-included Claude Code workflow (agents, commands, skills, prep templates).",
+  "description": "Cloud-deployable + self-hostable SaaS for Salesforce admins and consultants — retrieve, compare, and deploy metadata between orgs without the CLI.",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
   "engines": {
