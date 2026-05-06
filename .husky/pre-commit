@@ -1,0 +1,5 @@
+# Scoped pre-commit: lint-staged runs ESLint --fix and `vitest related`
+# on staged files only. The full test suite + lint + typecheck is
+# enforced at push time by .husky/pre-push, not here, so individual
+# commits stay fast and don't force batching of unrelated work.
+pnpm lint-staged

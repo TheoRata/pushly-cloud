@@ -1,0 +1,5 @@
+# Pre-push gate — mirrors CI's fast jobs (lint, typecheck, unit+component
+# tests) to catch cheap failures before they reach GitHub Actions and
+# (via Vercel) production. Bypass with `git push --no-verify` when you
+# want CI to evaluate a WIP push.
+bash scripts/pre-push-check.sh

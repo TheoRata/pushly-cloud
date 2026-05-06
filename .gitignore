@@ -1,0 +1,54 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+tmp/
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# MCP server config (contains API keys)
+.mcp.json
+
+# Trigger.dev
+.trigger
+
+# Ignore reference projects
+ai_docs/refs/.worktrees/
+
+# Git worktrees
+.worktrees/
+.claude/worktrees/
+
+# Claude Code assistant memory (per-user state, not project state)
+memory/
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# GitHub billing usage exports (contain org financial data)
+project_inputs/github_usage/

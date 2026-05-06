@@ -1,0 +1,7 @@
+{
+  "home": {
+    "title": "Nuxt + Supabase + Claude Code Starter",
+    "subtitle": "Replace this content with your app. Run the prep templates under ai_docs/prep_templates/ to generate your project's PRD, architecture, and roadmap.",
+    "cta": "Open Nuxt docs"
+  }
+}

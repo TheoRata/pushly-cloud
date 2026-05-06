@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/*
+ * Tailwind v4 + Nuxt UI v4 entry point.
+ *
+ * Add brand-specific token overrides in an `@theme { ... }` block below.
+ * See ai_docs/prep_templates/03_generate_ui_theme.md for the prompt that
+ * generates a project-specific theme spec, and `theme-template.html` for
+ * a ready-made HTML preview shell.
+ *
+ * Nuxt UI v4's color roles (primary, neutral, success, warning, error, info)
+ * are set in app/app.config.ts — change the named scales there.
+ */
